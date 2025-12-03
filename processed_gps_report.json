@@ -1,0 +1,10 @@
+{
+    "satellite_id": "SAT-X99",
+    "timestamp": "2025-12-03 19:53:05.270352",
+    "status": "OPTIMAL",
+    "detected_coordinates": {
+        "latitude": 89.519249,
+        "longitude": 39.306412
+    },
+    "ai_confidence_score": "98.5%"
+}
